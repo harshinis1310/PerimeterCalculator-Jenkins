@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     tools {
-        jdk 'jdk17'
-        maven 'maven3'
-    }
+    jdk 'JDK17'
+    maven 'Maven3'
+}
 
     stages {
         stage('Git Checkout') {
