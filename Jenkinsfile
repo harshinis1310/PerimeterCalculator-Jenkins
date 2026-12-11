@@ -57,18 +57,12 @@ pipeline {
         }
 
         stage('SonarQube Analysis') {
-            steps {
-                withSonarQubeEnv('SonarQube') {
-<<<<<<< HEAD
-                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar -Dsonar.projectKey=AreaCalculator'
-=======
-                     bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.0.0.4389:sonar -Dsonar.projectKey=AreaCalculator -Dsonar.projectName=AreaCalculator'
-
->>>>>>> a65d871fadae49dfdbe39e7572c7891fcdf93437
-                }
-            }
+    steps {
+        withSonarQubeEnv('SonarQube') {
+            bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar -Dsonar.projectKey=PerimeterCalculator'
         }
     }
+}
 
     post {
 <<<<<<< HEAD
